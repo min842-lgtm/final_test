@@ -1,0 +1,17 @@
+/*
+ * 두 정수 더하기 - C++
+ *  - 두 변수에 정수를 저장하고 더한 결과를 출력
+ */
+#include <iostream>
+
+int main()
+{
+    int a = 25;          // 첫 번째 정수
+    int b = 17;          // 두 번째 정수
+
+    int sum = a + b;     // 두 정수의 합
+
+    std::cout << a << " + " << b << " = " << sum << std::endl;
+
+    return 0;
+}
